@@ -1,0 +1,13 @@
+[ {
+  "profile" : "ECONOMICS",
+  "avgExamScore" : 3.700000047683716,
+  "studentCount" : 1,
+  "universityCount" : 1,
+  "universityNames" : "Санкт-Петербургский Государственный Университет"
+}, {
+  "profile" : "COMPUTER_SCIENCE",
+  "avgExamScore" : 4.700000047683716,
+  "studentCount" : 2,
+  "universityCount" : 1,
+  "universityNames" : "Московский Государственный Университет"
+} ]

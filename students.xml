@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<students>
+    <student>
+        <fullName>Дмитрий Петрович</fullName>
+        <universityId>1</universityId>
+        <currentCourseNumber>2</currentCourseNumber>
+        <avgExamScore>4.5</avgExamScore>
+    </student>
+    <student>
+        <fullName>Кирилл Киров</fullName>
+        <universityId>2</universityId>
+        <currentCourseNumber>3</currentCourseNumber>
+        <avgExamScore>3.7</avgExamScore>
+    </student>
+    <student>
+        <fullName>Леон Лермонтов</fullName>
+        <universityId>1</universityId>
+        <currentCourseNumber>2</currentCourseNumber>
+        <avgExamScore>4.9</avgExamScore>
+    </student>
+</students>

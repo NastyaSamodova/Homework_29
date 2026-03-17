@@ -1,0 +1,16 @@
+[ {
+  "fullName" : "Дмитрий Петрович",
+  "universityId" : "1",
+  "currentCourseNumber" : 2,
+  "avgExamScore" : 4.5
+}, {
+  "fullName" : "Кирилл Киров",
+  "universityId" : "2",
+  "currentCourseNumber" : 3,
+  "avgExamScore" : 3.7
+}, {
+  "fullName" : "Леон Лермонтов",
+  "universityId" : "1",
+  "currentCourseNumber" : 2,
+  "avgExamScore" : 4.9
+} ]
